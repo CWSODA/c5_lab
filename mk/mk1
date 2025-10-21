@@ -1,0 +1,10 @@
+FLAGS = -pedantic -Wall
+
+p1: p1.c vector.o matrix.o
+	gcc vector.o matrix.o p1.c -o p1 $(FLAGS)
+
+vector.o: vector.c vector.h
+	gcc -c vector.c $(FLAGS)
+
+matrix.o: matrix.c matrix.h
+	gcc -c matrix.c $(FLAGS)

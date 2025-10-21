@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "matrix.h": "c",
+        "stdio.h": "c"
+    }
+}
